@@ -23,4 +23,4 @@ def investment_cost(z, zeta, gamma):
 
 def terminal_utility(H):
     """Terminal utility from the final security level."""
-    return np.sqrt(H)
+    return np.sqrt(H+1)-1
